@@ -35,7 +35,6 @@ key_key.hotbar.9:key.keyboard.9
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
 key_key.brb.pin:key.keyboard.unknown
-key_key.ftbchunks.map:key.keyboard.semicolon
 key_key.ftbchunks.toggle_minimap:key.keyboard.unknown
 key_key.ftbchunks.claim_manager:key.keyboard.unknown
 key_key.ftbchunks.minimap.zoomIn:key.keyboard.equal
@@ -44,7 +43,6 @@ key_key.ftbchunks.add_waypoint:key.keyboard.unknown
 key_key.ftbchunks.waypoint_manager:key.keyboard.unknown
 key_key.ftbteams.open_gui:key.keyboard.unknown
 key_accessories.key.open_accessories_screen:key.keyboard.h
-key_key.battlepass.open:key.keyboard.right.alt
 key_key.catchindicator.open_config:key.keyboard.unknown
 key_key.catchrate.toggle_hud:key.keyboard.unknown
 key_key.catchrate.show_comparison:key.keyboard.world.2
@@ -61,16 +59,6 @@ key_key.cobblemon.upshiftparty:key.keyboard.up
 key_key.cobblemon.throwpartypokemon:key.keyboard.r
 key_key.cobblemon.ridingfreelook:key.keyboard.left.alt
 key_key.cobblemon-battle-extras.battle_logs:key.keyboard.unknown
-key_key.cobblemon_smartphone.open:key.keyboard.p
-key_key.cobblemon_smartphone.scanner:key.keyboard.right
-key_key.cobblemon_smartphone.quick_action_1:key.keyboard.unknown
-key_key.cobblemon_smartphone.quick_action_2:key.keyboard.unknown
-key_key.cobblemon_smartphone.quick_action_3:key.keyboard.unknown
-key_key.cobblemon_smartphone.quick_action_4:key.keyboard.unknown
-key_key.cobblemon_smartphone.quick_action_5:key.keyboard.unknown
-key_key.cobblemon_smartphone.quick_action_6:key.keyboard.unknown
-key_key.cobblemon_smartphone.answer_call:key.keyboard.unknown
-key_key.cobblemon_smartphone.decline_call:key.keyboard.unknown
 key_key.battleintroduction.skip_intro:key.keyboard.unknown
 key_key.cobblemonraiddens.mouse:key.keyboard.right.control
 key_key.cobblemonraiddens.accept:key.keyboard.f6
@@ -149,7 +137,7 @@ key_gui.xaero_alternative_list_players:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_on_map:key.keyboard.unknown
 key_gui.xaero_toggle_tracked_players_in_world:key.keyboard.unknown
 key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
-key_gui.xaero_open_map:key.keyboard.m
+key_gui.xaero_open_map:key.keyboard.unknown
 key_gui.xaero_open_settings:key.keyboard.right.bracket
 key_gui.xaero_world_map_server_settings:key.keyboard.unknown
 key_gui.xaero_map_zoom_in:key.keyboard.unknown
@@ -162,3 +150,4 @@ key_iris.keybind.reload:key.keyboard.unknown
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
+key_key.cobbleworld_aventure.carte:key.keyboard.semicolon

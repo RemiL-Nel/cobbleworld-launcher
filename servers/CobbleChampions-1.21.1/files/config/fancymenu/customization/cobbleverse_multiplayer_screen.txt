@@ -33,7 +33,7 @@ layout_action_executable_blocks {
 
 element {
   interactable = true
-  source = &9&lCOBBLE&e&lCHAMPIONS%n%&7Rejoins &6&lNELOUCOBBLEMON &7!
+  source = &9&lCOBBLE&e&lWORLD%n%&7Rejoins l'aventure !
   source_mode = direct
   shadow = true
   scale = 0.8

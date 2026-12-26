@@ -32,7 +32,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = &6&lNELOU&f&lCOBBLEMON
+  source = &6&lCOBBLE&f&lWORLD
   source_mode = direct
   shadow = true
   scale = 1.4

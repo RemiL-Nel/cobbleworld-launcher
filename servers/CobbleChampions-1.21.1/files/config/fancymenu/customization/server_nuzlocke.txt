@@ -32,7 +32,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = &6&lNELOU&f&lCOBBLEMON
+  source = &6&lCOBBLE&f&lWORLD
   source_mode = direct
   shadow = true
   scale = 1.4
@@ -111,7 +111,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_nuzlocke_status_actions
-  [executable_action_instance:server_nuzlocke_status_a0][action_type:sendmessage] = /nuzlocke
+  [executable_action_instance:server_nuzlocke_status_a0][action_type:sendmessage] = /nuz
   [executable_action_instance:server_nuzlocke_status_a1][action_type:closegui] = 
   [executable_block:server_nuzlocke_status_actions][type:generic] = [executables:server_nuzlocke_status_a0;server_nuzlocke_status_a1;]
   description = &7Affiche dans le chat si tu es%n%&7en mode normal ou Nuzlocke
@@ -156,7 +156,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_nuzlocke_toggle_actions
-  [executable_action_instance:server_nuzlocke_toggle_a0][action_type:sendmessage] = /nuzlocke toggle
+  [executable_action_instance:server_nuzlocke_toggle_a0][action_type:sendmessage] = /nuz toggle
   [executable_action_instance:server_nuzlocke_toggle_a1][action_type:closegui] = 
   [executable_block:server_nuzlocke_toggle_actions][type:generic] = [executables:server_nuzlocke_toggle_a0;server_nuzlocke_toggle_a1;]
   description = &7Bascule entre ton personnage normal%n%&7et ton personnage Nuzlocke%n%&c(impossible en plein combat)
@@ -201,7 +201,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_nuzlocke_biomes_actions
-  [executable_action_instance:server_nuzlocke_biomes_a0][action_type:sendmessage] = /nuzlocke biomes
+  [executable_action_instance:server_nuzlocke_biomes_a0][action_type:sendmessage] = /nuz biomes
   [executable_block:server_nuzlocke_biomes_actions][type:generic] = [executables:server_nuzlocke_biomes_a0;]
   description = &7Les zones déjà utilisées%n%&7par ta run Nuzlocke
   restartbackgroundanimations = true
@@ -245,7 +245,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_nuzlocke_leaderboard_actions
-  [executable_action_instance:server_nuzlocke_leaderboard_a0][action_type:sendmessage] = /nuzlocke leaderboard
+  [executable_action_instance:server_nuzlocke_leaderboard_a0][action_type:sendmessage] = /nuz lb
   [executable_block:server_nuzlocke_leaderboard_actions][type:generic] = [executables:server_nuzlocke_leaderboard_a0;]
   description = &7Les joueurs Nuzlocke classés%n%&7par nombre de badges
   restartbackgroundanimations = true

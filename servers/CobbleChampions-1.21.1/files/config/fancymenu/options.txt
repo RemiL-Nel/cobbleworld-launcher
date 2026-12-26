@@ -27,7 +27,7 @@ S:custom_window_icon_16 = '/config/fancymenu/assets/cobblechampions_icon_16.png'
 B:show_custom_window_icon = 'true';
 S:custom_window_icon_macos = '/config/fancymenu/assets/cobblechampions_icon_32.icns';
 S:custom_window_icon_32 = '/config/fancymenu/assets/cobblechampions_icon_32.png';
-S:custom_window_title = 'CobbleChampions';
+S:custom_window_title = 'CobbleWorld';
 
 
 ##[multiplayer_screen]

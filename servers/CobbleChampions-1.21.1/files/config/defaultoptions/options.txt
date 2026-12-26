@@ -47,7 +47,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:false
-resourcePacks:["vanilla","fabric","cobbreeding:pasturefix","highlight:highlight_extended","continuity:default","continuity:glass_pane_culling_fix","cobbreeding:coloredeggs","vanillabackport:freshly_animated","cobblemon:gyaradosjump","cobblemon:uniqueshinyforms","mega_showdown:gyaradosjumpingmega","mega_showdown:regionbiasmsd","file/CurseForge RP.zip","file/COBBLEVERSE RCTmod RP.zip","file/COBBLEVERSE RP [CF].zip","cobblemon:regionbiasforms","file/pokesale_icons","file/NelouCobblemon TCG Cards.zip","$polymer-resources","file/CobbleTunes_ResourcePack.zip","file/E19 Cobblemon Minimap Icons.zip","file/CCC_2.2.zip","file/Hydro Reanimodel Pack 0.1.9a - 1.8.zip"]
+resourcePacks:["vanilla","fabric","cobbreeding:pasturefix","highlight:highlight_extended","continuity:default","continuity:glass_pane_culling_fix","cobbreeding:coloredeggs","vanillabackport:freshly_animated","cobblemon:gyaradosjump","cobblemon:uniqueshinyforms","mega_showdown:gyaradosjumpingmega","mega_showdown:regionbiasmsd","file/CurseForge RP.zip","file/COBBLEVERSE RCTmod RP.zip","file/COBBLEVERSE RP [CF].zip","cobblemon:regionbiasforms","file/pokesale_icons","file/CobbleWorld TCG Cards.zip","$polymer-resources","file/CobbleTunes_ResourcePack.zip","file/E19 Cobblemon Minimap Icons.zip","file/CCC_2.2.zip","file/Hydro Reanimodel Pack 0.1.9a - 1.8.zip"]
 incompatibleResourcePacks:[]
 chatVisibility:0
 chatOpacity:1.0

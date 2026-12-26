@@ -32,7 +32,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = &6&lNELOU&f&lCOBBLEMON
+  source = &6&lCOBBLE&f&lWORLD
   source_mode = direct
   shadow = true
   scale = 1.4
@@ -155,7 +155,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_ranked_shop_actions
-  [executable_action_instance:server_ranked_shop_a0][action_type:sendmessage] = /rankedshop
+  [executable_action_instance:server_ranked_shop_a0][action_type:sendmessage] = /rc
   [executable_block:server_ranked_shop_actions][type:generic] = [executables:server_ranked_shop_a0;]
   description = &7Dépenser tes Ranked Coins
   restartbackgroundanimations = true
@@ -199,7 +199,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_ranked_coins_actions
-  [executable_action_instance:server_ranked_coins_a0][action_type:sendmessage] = /rankedcoins
+  [executable_action_instance:server_ranked_coins_a0][action_type:sendmessage] = /rc
   [executable_action_instance:server_ranked_coins_a1][action_type:closegui] = 
   [executable_block:server_ranked_coins_actions][type:generic] = [executables:server_ranked_coins_a0;server_ranked_coins_a1;]
   description = &7Affiche ton solde dans le chat%n%&7(+4 par victoire, +1 par défaite)

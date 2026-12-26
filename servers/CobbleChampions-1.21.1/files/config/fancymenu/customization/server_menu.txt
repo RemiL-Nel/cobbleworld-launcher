@@ -32,7 +32,7 @@ layout_action_executable_blocks {
 }
 
 element {
-  source = &6&lNELOU&f&lCOBBLEMON
+  source = &6&lCOBBLE&f&lWORLD
   source_mode = direct
   shadow = true
   scale = 1.4
@@ -409,7 +409,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_menu_pokesale_actions
-  [executable_action_instance:server_menu_pokesale_a0][action_type:sendmessage] = /pokesale
+  [executable_action_instance:server_menu_pokesale_a0][action_type:sendmessage] = /sell
   [executable_block:server_menu_pokesale_actions][type:generic] = [executables:server_menu_pokesale_a0;]
   description = &7Revendre tes Pokémon%n%&7contre des CobbleDollars
   restartbackgroundanimations = true
@@ -453,7 +453,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_menu_berry_actions
-  [executable_action_instance:server_menu_berry_a0][action_type:sendmessage] = /berrymarket
+  [executable_action_instance:server_menu_berry_a0][action_type:sendmessage] = /berries
   [executable_block:server_menu_berry_actions][type:generic] = [executables:server_menu_berry_a0;]
   description = &7Revendre tes baies,%n%&7prix qui changent chaque jour
   restartbackgroundanimations = true
@@ -541,7 +541,7 @@ element {
 
 element {
   button_element_executable_block_identifier = server_menu_neloucoin_actions
-  [executable_action_instance:server_menu_neloucoin_a0][action_type:sendmessage] = /neloucoin
+  [executable_action_instance:server_menu_neloucoin_a0][action_type:sendmessage] = /nc
   [executable_action_instance:server_menu_neloucoin_a1][action_type:closegui] = 
   [executable_block:server_menu_neloucoin_actions][type:generic] = [executables:server_menu_neloucoin_a0;server_menu_neloucoin_a1;]
   description = &7Affiche ton solde de NelouCoins%n%&7dans le chat
@@ -623,141 +623,12 @@ element {
   layer_hidden_in_editor = false
 }
 
-element {
-  button_element_executable_block_identifier = server_menu_warps_actions
-  [executable_action_instance:server_menu_warps_a0][action_type:opengui] = server_warps
-  [executable_block:server_menu_warps_actions][type:generic] = [executables:server_menu_warps_a0;]
-  description = &7Voyager entre les régions
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  navigatable = true
-  is_template = false
-  template_share_with = buttons
-  element_type = custom_button
-  instance_identifier = server_menu_warps
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = 74
-  y = -64
-  width = 120
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = server_menu_warps_requirements
-  [loading_requirement_container_meta:server_menu_warps_requirements] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
-  label = Warps
-}
 
-element {
-  button_element_executable_block_identifier = server_menu_arenes_actions
-  [executable_action_instance:server_menu_arenes_a0][action_type:sendmessage] = /arenes
-  [executable_block:server_menu_arenes_actions][type:generic] = [executables:server_menu_arenes_a0;]
-  description = &7Localiser les arènes et ligues%n%&7de chaque région (cartes)
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  navigatable = true
-  is_template = false
-  template_share_with = buttons
-  element_type = custom_button
-  instance_identifier = server_menu_arenes
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = 74
-  y = -40
-  width = 120
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = server_menu_arenes_requirements
-  [loading_requirement_container_meta:server_menu_arenes_requirements] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
-  label = Guide des arènes
-}
 
-element {
-  button_element_executable_block_identifier = server_menu_ranks_actions
-  [executable_action_instance:server_menu_ranks_a0][action_type:opengui] = server_ranks
-  [executable_block:server_menu_ranks_actions][type:generic] = [executables:server_menu_ranks_a0;]
-  description = &7Acheter les rangs régionaux%n%&7(Johto, Hoenn, Sinnoh)
-  restartbackgroundanimations = true
-  nine_slice_custom_background = false
-  nine_slice_border_x = 5
-  nine_slice_border_y = 5
-  navigatable = true
-  is_template = false
-  template_share_with = buttons
-  element_type = custom_button
-  instance_identifier = server_menu_ranks
-  appearance_delay = no_delay
-  appearance_delay_seconds = 1.0
-  fade_in_v2 = no_fading
-  fade_in_speed = 1.0
-  fade_out = no_fading
-  fade_out_speed = 1.0
-  base_opacity = 1.0
-  auto_sizing = false
-  sticky_anchor = false
-  anchor_point = mid-centered
-  x = 74
-  y = -16
-  width = 120
-  height = 20
-  stretch_x = false
-  stretch_y = false
-  stay_on_screen = true
-  element_loading_requirement_container_identifier = server_menu_ranks_requirements
-  [loading_requirement_container_meta:server_menu_ranks_requirements] = [groups:][instances:]
-  enable_parallax = false
-  parallax_intensity = 0.5
-  invert_parallax = false
-  animated_offset_x = 0
-  animated_offset_y = 0
-  load_once_per_session = false
-  in_editor_color = #FFC800FF
-  layer_hidden_in_editor = false
-  label = Rangs
-}
 
 element {
   button_element_executable_block_identifier = server_menu_leaderboard_actions
-  [executable_action_instance:server_menu_leaderboard_a0][action_type:sendmessage] = /leaderboard
+  [executable_action_instance:server_menu_leaderboard_a0][action_type:sendmessage] = /lb
   [executable_block:server_menu_leaderboard_actions][type:generic] = [executables:server_menu_leaderboard_a0;]
   description = &7Meilleurs joueurs : argent,%n%&7Pokédex, shiny, Nuzlocke
   restartbackgroundanimations = true
@@ -780,7 +651,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-centered
   x = 74
-  y = 8
+  y = -64
   width = 120
   height = 20
   stretch_x = false
@@ -824,7 +695,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-centered
   x = 74
-  y = 32
+  y = -40
   width = 120
   height = 20
   stretch_x = false
@@ -868,7 +739,7 @@ element {
   sticky_anchor = false
   anchor_point = mid-centered
   x = 74
-  y = 56
+  y = -16
   width = 120
   height = 20
   stretch_x = false
